@@ -1,0 +1,6 @@
+<!-- Versão única, aplicada a todos os projetos da solução -->
+<Project>
+  <PropertyGroup>
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+</Project>
